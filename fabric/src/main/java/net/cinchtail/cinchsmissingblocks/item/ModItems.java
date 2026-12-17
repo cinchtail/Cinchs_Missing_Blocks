@@ -1,12 +1,12 @@
 package net.cinchtail.cinchsmissingblocks.item;
 
-import net.cinchtail.cinchsmissingblocks.CinchsMissingBlocks;
+import net.cinchtail.cinchsmissingblocks.CinchsMissingBlocksFabric;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
-import static net.cinchtail.cinchsmissingblocks.CinchsMissingBlocks.MOD_ID;
+import static net.cinchtail.cinchsmissingblocks.CinchsMissingBlocksFabric.MOD_ID;
 
 public class ModItems {
 
@@ -15,9 +15,9 @@ public class ModItems {
 
 
     private static Item registerItem(String name, Item item) {
-        return Registry.register(Registries.ITEM, Identifier.of(CinchsMissingBlocks.MOD_ID, name), item);
+        return Registry.register(Registries.ITEM, Identifier.of(CinchsMissingBlocksFabric.MOD_ID, name), item);
     }
     public static void registerModItems() {
-        CinchsMissingBlocks.LOGGER.info("Registering ModItems for " + MOD_ID);
+        CinchsMissingBlocksFabric.LOGGER.info("Registering ModItems for " + MOD_ID);
     }
 }

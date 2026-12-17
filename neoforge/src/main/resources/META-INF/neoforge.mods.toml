@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "${neoforge_loader_version_range}"
-license = "${license}"
+license = "${mod_license}"
 
 [[mods]]
 modId = "${mod_id}"
@@ -8,13 +8,14 @@ version = "${version}"
 displayName = "${mod_name}"
 displayURL = "${mod_homepage}"
 issueTrackerURL = "${mod_issues}"
-logoFile = "icon.png"
-credits = "${credits}"
+logoFile = "banner.png"
+credits = "${mod_credits}"
 authors = "${mod_author}"
-description = '''${description}'''
+description = '''${mod_description}'''
 
 [[mixins]]
 config = "${mod_id}.mixins.json"
+
 [[mixins]]
 config = "${mod_id}.neoforge.mixins.json"
 

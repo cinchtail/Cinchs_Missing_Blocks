@@ -3,7 +3,7 @@ package net.cinchtail.cinchsmissingblocks.network;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
-import static net.cinchtail.cinchsmissingblocks.CinchsMissingBlocks.MOD_ID;
+import static net.cinchtail.cinchsmissingblocks.CinchsMissingBlocksNeoForge.MOD_ID;
 
 public final class NetworkInit {
     private NetworkInit() {}

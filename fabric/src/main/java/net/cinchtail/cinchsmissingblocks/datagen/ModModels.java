@@ -6,7 +6,7 @@ import net.minecraft.util.Identifier;
 
 import java.util.Optional;
 
-import static net.cinchtail.cinchsmissingblocks.CinchsMissingBlocks.MOD_ID;
+import static net.cinchtail.cinchsmissingblocks.CinchsMissingBlocksFabric.MOD_ID;
 
 public class ModModels {
 

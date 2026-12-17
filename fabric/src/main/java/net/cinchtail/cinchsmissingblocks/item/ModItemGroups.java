@@ -1,6 +1,6 @@
 package net.cinchtail.cinchsmissingblocks.item;
 
-import net.cinchtail.cinchsmissingblocks.CinchsMissingBlocks;
+import net.cinchtail.cinchsmissingblocks.CinchsMissingBlocksFabric;
 import net.cinchtail.cinchsmissingblocks.block.ModBlocks;
 import net.cinchtail.cinchsmissingblocks.config.ModConfigs;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
@@ -12,7 +12,7 @@ import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-import static net.cinchtail.cinchsmissingblocks.CinchsMissingBlocks.MOD_ID;
+import static net.cinchtail.cinchsmissingblocks.CinchsMissingBlocksFabric.MOD_ID;
 
 public class ModItemGroups {
 
@@ -448,6 +448,6 @@ public class ModItemGroups {
                     }).build());
 
     public static void registerItemGroups() {
-        CinchsMissingBlocks.LOGGER.info("Registering Item Groups for " + MOD_ID);
+        CinchsMissingBlocksFabric.LOGGER.info("Registering Item Groups for " + MOD_ID);
     }
 }

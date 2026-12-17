@@ -2,6 +2,7 @@
   "required": true,
   "package": "net.cinchtail.cinchsmissingblocks.mixin",
   "compatibilityLevel": "JAVA_21",
+  "plugin": "net.cinchtail.cinchsmissingblocks.mixin.MixinPluginConfig",
   "mixins": [
     "ChiseledTuffBricksMixin"
   ],
@@ -11,7 +12,6 @@
   "overwrites": {
     "requireAnnotations": true
   },
-  "plugin": "net.cinchtail.cinchsmissingblocks.mixin.MixinPluginConfig",
   "mixinextras": {
     "minVersion": "0.5.0"
   }

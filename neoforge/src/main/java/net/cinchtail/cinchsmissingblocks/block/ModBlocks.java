@@ -1,11 +1,14 @@
 package net.cinchtail.cinchsmissingblocks.block;
 
-import net.cinchtail.cinchsmissingblocks.CinchsMissingBlocks;
+import net.cinchtail.cinchsmissingblocks.CinchsMissingBlocksNeoForge;
 import net.cinchtail.cinchsmissingblocks.block.custom.SculkInlaidDeepslateBlock;
 import net.cinchtail.cinchsmissingblocks.block.custom.TintedGlassPaneBlock;
 import net.cinchtail.cinchsmissingblocks.util.ModBlockSetType;
+import net.cinchtail.cinchsmissingblocks.util.ModWoodTypes;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -13,6 +16,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.Registry;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.resources.ResourceLocation;
+import net.neoforged.neoforge.registries.DeferredBlock;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
@@ -102,7 +106,7 @@ public class ModBlocks {
                     .sound(SoundType.DRIPSTONE_BLOCK)));
     public static final Block POLISHED_DRIPSTONE_STAIRS = registerBlock("polished_dripstone_stairs",
             new StairBlock(Blocks.DRIPSTONE_BLOCK.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.DRIPSTONE_BLOCK).strength(1.5F, 6.0F)
-                            .sound(SoundType.DRIPSTONE_BLOCK)));
+                    .sound(SoundType.DRIPSTONE_BLOCK)));
     public static final Block POLISHED_DRIPSTONE_SLAB = registerBlock("polished_dripstone_slab",
             new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.DRIPSTONE_BLOCK).strength(1.5F, 6.0F)
                     .sound(SoundType.DRIPSTONE_BLOCK)));
@@ -158,7 +162,7 @@ public class ModBlocks {
                     .sound(SoundType.TUFF_BRICKS)));
     public static final Block CRACKED_TUFF_BRICK_STAIRS = registerBlock("cracked_tuff_brick_stairs",
             new StairBlock(Blocks.TUFF_BRICKS.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.TUFF_BRICKS)
-                            .strength(1.5F, 6.0F).sound(SoundType.TUFF_BRICKS)));
+                    .strength(1.5F, 6.0F).sound(SoundType.TUFF_BRICKS)));
     public static final Block CRACKED_TUFF_BRICK_SLAB = registerBlock("cracked_tuff_brick_slab",
             new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.TUFF_BRICKS)
                     .strength(1.5F, 6.0F).sound(SoundType.TUFF_BRICKS)));
@@ -187,7 +191,7 @@ public class ModBlocks {
                     .sound(SoundType.STONE)));
     public static final Block ANDESITE_BRICK_STAIRS = registerBlock("andesite_brick_stairs",
             new StairBlock(Blocks.POLISHED_ANDESITE.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_ANDESITE)
-                            .strength(1.5F, 6.0F).sound(SoundType.STONE)));
+                    .strength(1.5F, 6.0F).sound(SoundType.STONE)));
     public static final Block ANDESITE_BRICK_SLAB = registerBlock("andesite_brick_slab",
             new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_ANDESITE)
                     .strength(1.5F, 6.0F).sound(SoundType.STONE)));
@@ -199,7 +203,7 @@ public class ModBlocks {
                     .sound(SoundType.STONE)));
     public static final Block CRACKED_ANDESITE_BRICK_STAIRS = registerBlock("cracked_andesite_brick_stairs",
             new StairBlock(Blocks.POLISHED_ANDESITE.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_ANDESITE)
-                            .strength(1.5F, 6.0F).sound(SoundType.STONE)));
+                    .strength(1.5F, 6.0F).sound(SoundType.STONE)));
     public static final Block CRACKED_ANDESITE_BRICK_SLAB = registerBlock("cracked_andesite_brick_slab",
             new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_ANDESITE)
                     .strength(1.5F, 6.0F).sound(SoundType.STONE)));
@@ -211,7 +215,7 @@ public class ModBlocks {
                     .sound(SoundType.STONE)));
     public static final Block MOSSY_ANDESITE_BRICK_STAIRS = registerBlock("mossy_andesite_brick_stairs",
             new StairBlock(Blocks.POLISHED_ANDESITE.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_ANDESITE)
-                            .strength(1.5F, 6.0F).sound(SoundType.STONE)));
+                    .strength(1.5F, 6.0F).sound(SoundType.STONE)));
     public static final Block MOSSY_ANDESITE_BRICK_SLAB = registerBlock("mossy_andesite_brick_slab",
             new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_ANDESITE)
                     .strength(1.5F, 6.0F).sound(SoundType.STONE)));
@@ -234,7 +238,7 @@ public class ModBlocks {
                     .sound(SoundType.STONE)));
     public static final Block GRANITE_BRICK_STAIRS = registerBlock("granite_brick_stairs",
             new StairBlock(Blocks.POLISHED_GRANITE.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_GRANITE)
-                            .strength(1.5F, 6.0F).sound(SoundType.STONE)));
+                    .strength(1.5F, 6.0F).sound(SoundType.STONE)));
     public static final Block GRANITE_BRICK_SLAB = registerBlock("granite_brick_slab",
             new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_GRANITE)
                     .strength(1.5F, 6.0F).sound(SoundType.STONE)));
@@ -246,7 +250,7 @@ public class ModBlocks {
                     .sound(SoundType.STONE)));
     public static final Block CRACKED_GRANITE_BRICK_STAIRS = registerBlock("cracked_granite_brick_stairs",
             new StairBlock(Blocks.POLISHED_GRANITE.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_GRANITE)
-                            .strength(1.5F, 6.0F).sound(SoundType.STONE)));
+                    .strength(1.5F, 6.0F).sound(SoundType.STONE)));
     public static final Block CRACKED_GRANITE_BRICK_SLAB = registerBlock("cracked_granite_brick_slab",
             new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_GRANITE)
                     .strength(1.5F, 6.0F).sound(SoundType.STONE)));
@@ -258,7 +262,7 @@ public class ModBlocks {
                     .sound(SoundType.STONE)));
     public static final Block MOSSY_GRANITE_BRICK_STAIRS = registerBlock("mossy_granite_brick_stairs",
             new StairBlock(Blocks.POLISHED_GRANITE.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_GRANITE)
-                            .strength(1.5F, 6.0F).sound(SoundType.STONE)));
+                    .strength(1.5F, 6.0F).sound(SoundType.STONE)));
     public static final Block MOSSY_GRANITE_BRICK_SLAB = registerBlock("mossy_granite_brick_slab",
             new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_GRANITE)
                     .strength(1.5F, 6.0F).sound(SoundType.STONE)));
@@ -283,7 +287,7 @@ public class ModBlocks {
                     .sound(SoundType.STONE)));
     public static final Block DIORITE_BRICK_STAIRS = registerBlock("diorite_brick_stairs",
             new StairBlock(Blocks.POLISHED_DIORITE.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_DIORITE)
-                            .strength(1.5F, 6.0F).sound(SoundType.STONE)));
+                    .strength(1.5F, 6.0F).sound(SoundType.STONE)));
     public static final Block DIORITE_BRICK_SLAB = registerBlock("diorite_brick_slab",
             new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_DIORITE)
                     .strength(1.5F, 6.0F).sound(SoundType.STONE)));
@@ -665,6 +669,9 @@ public class ModBlocks {
                     .strength(0.4F).sound(SoundType.NETHERRACK)));
 
     //Nether Bricks
+    public static final Block NETHER_BRICK_FENCE_GATE = registerBlock("nether_brick_fence_gate",
+            new FenceGateBlock(ModWoodTypes.NETHER_BRICKS, BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICKS)
+                    .forceSolidOn().strength(2.0F, 6.0F)));
     public static final Block CRACKED_NETHER_BRICK_STAIRS = registerBlock("cracked_nether_brick_stairs",
             new StairBlock(Blocks.NETHER_BRICKS.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICKS)
                     .strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)));
@@ -677,11 +684,19 @@ public class ModBlocks {
     public static final Block CRACKED_NETHER_BRICK_FENCE = registerBlock("cracked_nether_brick_fence",
             new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICK_FENCE)
                     .strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)));
+    public static final Block CRACKED_NETHER_BRICK_FENCE_GATE = registerBlock("cracked_nether_brick_fence_gate",
+            new FenceGateBlock(ModWoodTypes.NETHER_BRICKS, BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICKS)
+                    .forceSolidOn().strength(2.0F, 6.0F)));
+    public static final Block NETHER_BRICK_PILLAR = registerBlock("nether_brick_pillar",
+            new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICKS)));
 
     //Red Nether Bricks
     public static final Block RED_NETHER_BRICK_FENCE = registerBlock("red_nether_brick_fence",
             new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICK_FENCE)
                     .strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)));
+    public static final Block RED_NETHER_BRICK_FENCE_GATE = registerBlock("red_nether_brick_fence_gate",
+            new FenceGateBlock(ModWoodTypes.NETHER_BRICKS, BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICKS)
+                    .forceSolidOn().strength(2.0F, 6.0F)));
     public static final Block CRACKED_RED_NETHER_BRICKS = registerBlock("cracked_red_nether_bricks",
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.RED_NETHER_BRICKS)
                     .strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)));
@@ -697,9 +712,14 @@ public class ModBlocks {
     public static final Block CRACKED_RED_NETHER_BRICK_FENCE = registerBlock("cracked_red_nether_brick_fence",
             new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICK_FENCE)
                     .strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)));
+    public static final Block CRACKED_RED_NETHER_BRICK_FENCE_GATE = registerBlock("cracked_red_nether_brick_fence_gate",
+            new FenceGateBlock(ModWoodTypes.NETHER_BRICKS, BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICKS)
+                    .forceSolidOn().strength(2.0F, 6.0F)));
     public static final Block CHISELED_RED_NETHER_BRICKS = registerBlock("chiseled_red_nether_bricks",
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.RED_NETHER_BRICKS).strength(2.0F, 6.0F)
                     .sound(SoundType.NETHER_BRICKS)));
+    public static final Block RED_NETHER_BRICK_PILLAR = registerBlock("red_nether_brick_pillar",
+            new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.RED_NETHER_BRICKS)));
 
     //Blue Nether Bricks
     public static final Block BLUE_NETHER_BRICKS = registerBlock("blue_nether_bricks",
@@ -717,6 +737,9 @@ public class ModBlocks {
     public static final Block BLUE_NETHER_BRICK_FENCE = registerBlock("blue_nether_brick_fence",
             new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICK_FENCE)
                     .strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)));
+    public static final Block BLUE_NETHER_BRICK_FENCE_GATE = registerBlock("blue_nether_brick_fence_gate",
+            new FenceGateBlock(ModWoodTypes.NETHER_BRICKS, BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICKS)
+                    .forceSolidOn().strength(2.0F, 6.0F)));
     public static final Block CRACKED_BLUE_NETHER_BRICKS = registerBlock("cracked_blue_nether_bricks",
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICKS)
                     .strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)));
@@ -732,9 +755,14 @@ public class ModBlocks {
     public static final Block CRACKED_BLUE_NETHER_BRICK_FENCE = registerBlock("cracked_blue_nether_brick_fence",
             new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICK_FENCE)
                     .strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)));
+    public static final Block CRACKED_BLUE_NETHER_BRICK_FENCE_GATE = registerBlock("cracked_blue_nether_brick_fence_gate",
+            new FenceGateBlock(ModWoodTypes.NETHER_BRICKS, BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICKS)
+                    .forceSolidOn().strength(2.0F, 6.0F)));
     public static final Block CHISELED_BLUE_NETHER_BRICKS = registerBlock("chiseled_blue_nether_bricks",
             new Block(BlockBehaviour.Properties.ofFullCopy(ModBlocks.BLUE_NETHER_BRICKS).strength(2.0F, 6.0F)
                     .sound(SoundType.NETHER_BRICKS)));
+    public static final Block BLUE_NETHER_BRICK_PILLAR = registerBlock("blue_nether_brick_pillar",
+            new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.BLUE_NETHER_BRICKS)));
 
     //Prismarine Blocks
     public static final Block PRISMARINE_BRICK_WALL = registerBlock("prismarine_brick_wall",
@@ -885,6 +913,77 @@ public class ModBlocks {
             new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.RED_SANDSTONE).strength(0.8F)
                     .sound(SoundType.STONE)));
 
+    //Soul Sandstone Blocks
+    public static final Block SOUL_SANDSTONE = registerBlock("soul_sandstone",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE)
+                    .mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.COW_BELL).strength(0.8F).sound(SoundType.STONE)));
+    public static final Block SOUL_SANDSTONE_STAIRS = registerBlock("soul_sandstone_stairs",
+            new StairBlock(ModBlocks.SOUL_SANDSTONE.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE)
+                    .mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.COW_BELL).strength(0.8F).sound(SoundType.STONE)));
+    public static final Block SOUL_SANDSTONE_SLAB = registerBlock("soul_sandstone_slab",
+            new SlabBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE)
+                    .mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.COW_BELL).strength(0.8F).sound(SoundType.STONE)));
+    public static final Block SOUL_SANDSTONE_WALL = registerBlock("soul_sandstone_wall",
+            new WallBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE)
+                    .mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.COW_BELL).strength(0.8F).sound(SoundType.STONE)));
+    public static final Block SMOOTH_SOUL_SANDSTONE = registerBlock("smooth_soul_sandstone",
+            new Block(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE)
+                    .mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.COW_BELL)
+                    .requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block SMOOTH_SOUL_SANDSTONE_STAIRS = registerBlock("smooth_soul_sandstone_stairs",
+            new StairBlock(Blocks.SMOOTH_SANDSTONE.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.SMOOTH_SANDSTONE)
+                    .mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.COW_BELL).strength(2.0F, 6.0F).sound(SoundType.STONE)));
+    public static final Block SMOOTH_SOUL_SANDSTONE_SLAB = registerBlock("smooth_soul_sandstone_slab",
+            new SlabBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SMOOTH_SOUL_SANDSTONE)
+                    .mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.COW_BELL).requiresCorrectToolForDrops()
+                    .strength(2.0F, 6.0F)));
+    public static final Block SMOOTH_SOUL_SANDSTONE_WALL = registerBlock("smooth_soul_sandstone_wall",
+            new WallBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SMOOTH_SOUL_SANDSTONE)
+                    .mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.COW_BELL).requiresCorrectToolForDrops()
+                    .strength(2.0F, 6.0F)));
+    public static final Block CUT_SOUL_SANDSTONE = registerBlock("cut_soul_sandstone",
+            new Block(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE)
+                    .strength(0.8F).sound(SoundType.STONE).mapColor(MapColor.COLOR_BROWN)));
+    public static final Block CUT_SOUL_SANDSTONE_STAIRS = registerBlock("cut_soul_sandstone_stairs",
+            new StairBlock(ModBlocks.CUT_SOUL_SANDSTONE.defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(ModBlocks.CUT_SOUL_SANDSTONE).strength(0.8F)
+                            .sound(SoundType.STONE).mapColor(MapColor.COLOR_BROWN)));
+    public static final Block CUT_SOUL_SANDSTONE_SLAB = registerBlock("cut_soul_sandstone_slab",
+            new SlabBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.CUT_SOUL_SANDSTONE)
+                    .strength(0.8F).sound(SoundType.STONE).mapColor(MapColor.COLOR_BROWN)));
+    public static final Block CUT_SOUL_SANDSTONE_WALL = registerBlock("cut_soul_sandstone_wall",
+            new WallBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.CUT_SOUL_SANDSTONE)
+                    .strength(0.8F).sound(SoundType.STONE).mapColor(MapColor.COLOR_BROWN)));
+    public static final Block SOUL_SANDSTONE_BRICKS = registerBlock("soul_sandstone_bricks",
+            new Block(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE).strength(0.8F)
+                    .sound(SoundType.STONE)));
+    public static final Block SOUL_SANDSTONE_BRICK_STAIRS = registerBlock("soul_sandstone_brick_stairs",
+            new StairBlock(ModBlocks.SOUL_SANDSTONE_BRICKS.defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE_BRICKS).strength(0.8F).sound(SoundType.STONE)));
+    public static final Block SOUL_SANDSTONE_BRICK_SLAB = registerBlock("soul_sandstone_brick_slab",
+            new SlabBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE_BRICKS)
+                    .strength(0.8F).sound(SoundType.STONE)));
+    public static final Block SOUL_SANDSTONE_BRICK_WALL = registerBlock("soul_sandstone_brick_wall",
+            new WallBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE_BRICKS)
+                    .strength(0.8F).sound(SoundType.STONE)));
+    public static final Block CHISELED_SOUL_SANDSTONE = registerBlock("chiseled_soul_sandstone",
+            new Block(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE_BRICKS)
+                    .strength(0.8F).sound(SoundType.STONE)));
+    public static final Block CRACKED_SOUL_SANDSTONE_BRICKS = registerBlock("cracked_soul_sandstone_bricks",
+            new Block(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE_BRICKS).strength(0.8F)
+                    .sound(SoundType.STONE)));
+    public static final Block CRACKED_SOUL_SANDSTONE_BRICK_STAIRS = registerBlock("cracked_soul_sandstone_brick_stairs",
+            new StairBlock(ModBlocks.SOUL_SANDSTONE_BRICKS.defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE_BRICKS).strength(0.8F).sound(SoundType.STONE)));
+    public static final Block CRACKED_SOUL_SANDSTONE_BRICK_SLAB = registerBlock("cracked_soul_sandstone_brick_slab",
+            new SlabBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE_BRICKS)
+                    .strength(0.8F).sound(SoundType.STONE)));
+    public static final Block CRACKED_SOUL_SANDSTONE_BRICK_WALL = registerBlock("cracked_soul_sandstone_brick_wall",
+            new WallBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE_BRICKS)
+                    .strength(0.8F).sound(SoundType.STONE)));
+    public static final Block SOUL_SANDSTONE_BRICK_PILLAR = registerBlock("soul_sandstone_brick_pillar",
+            new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(ModBlocks.SOUL_SANDSTONE_BRICKS).strength(0.8F).sound(SoundType.STONE)));
+
     //Purpur Blocks
     public static final Block PURPUR_WALL = registerBlock("purpur_wall",
             new WallBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.PURPUR_BLOCK)
@@ -908,6 +1007,9 @@ public class ModBlocks {
             new TintedGlassPaneBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS_PANE).strength(0.3F).sound(SoundType.GLASS).noOcclusion()));
 
     //Terracotta Variants
+    public static final Block GLAZED_TERRACOTTA = registerBlock("glazed_terracotta",
+            new GlazedTerracottaBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.TERRACOTTA).pushReaction(PushReaction.PUSH_ONLY)
+                    .sound(SoundType.STONE).strength(1.4F)));
     public static final Block TERRACOTTA_STAIRS = registerBlock("terracotta_stairs",
             new StairBlock(Blocks.TERRACOTTA.defaultBlockState(),BlockBehaviour.Properties.ofFullCopy(Blocks.TERRACOTTA)
                     .sound(SoundType.STONE).strength(1.25F, 4.2F)));
@@ -1211,19 +1313,17 @@ public class ModBlocks {
 
 
     private static Block registerBlock(String name, Block block) {
-        ResourceLocation id = ResourceLocation.fromNamespaceAndPath(CinchsMissingBlocks.MOD_ID, name);
+        ResourceLocation id = ResourceLocation.fromNamespaceAndPath(CinchsMissingBlocksNeoForge.MOD_ID, name);
         CINCHS_BLOCKS.put(id, block);
         return block;
     }
-
     public static void registerBlocks() {
         CINCHS_BLOCKS.forEach((id, value) -> Registry.register(BuiltInRegistries.BLOCK, id, value));
-        CinchsMissingBlocks.LOGGER.info("Registered {} blocks for {}", CINCHS_BLOCKS.size(), CinchsMissingBlocks.MOD_ID);
+        CinchsMissingBlocksNeoForge.LOGGER.info("Registered {} blocks for {}", CINCHS_BLOCKS.size(), CinchsMissingBlocksNeoForge.MOD_ID);
     }
-
     public static void registerBlockItems() {
         CINCHS_BLOCKS.forEach((id, block) ->
                 Registry.register(BuiltInRegistries.ITEM, id, new BlockItem(block, new Item.Properties())));
-        CinchsMissingBlocks.LOGGER.info("Registered {} block items for {}", CINCHS_BLOCKS.size(), CinchsMissingBlocks.MOD_ID);
+        CinchsMissingBlocksNeoForge.LOGGER.info("Registered {} block items for {}", CINCHS_BLOCKS.size(), CinchsMissingBlocksNeoForge.MOD_ID);
     }
 }
