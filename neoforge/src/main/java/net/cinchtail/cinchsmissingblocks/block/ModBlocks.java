@@ -40,50 +40,6 @@ public class ModBlocks {
             ColorCollection.prefixWithColor(ColorCollection.create("concrete_wall"));
 
     //Calcite Blocks
-    public static final Block CALCITE_STAIRS = registerBlock("calcite_stairs",
-            properties -> new StairBlock(Blocks.CALCITE.defaultBlockState(),
-                    properties.strength(0.75F).sound(BlockSoundSets.CALCITE)
-                            .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block CALCITE_SLAB = registerBlock("calcite_slab",
-            properties -> new SlabBlock(properties
-                    .strength(0.75F).sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block CALCITE_WALL = registerBlock("calcite_wall",
-            properties -> new WallBlock(properties
-                    .strength(0.75F).sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block POLISHED_CALCITE = registerBlock("polished_calcite",
-            properties -> new Block(properties.strength(1F, 1.0F)
-                    .sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block POLISHED_CALCITE_STAIRS = registerBlock("polished_calcite_stairs",
-            properties -> new StairBlock(Blocks.CALCITE.defaultBlockState(), properties
-                    .strength(1F, 1.0F).sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block POLISHED_CALCITE_SLAB = registerBlock("polished_calcite_slab",
-            properties -> new SlabBlock(properties
-                    .strength(1F, 1.0F).sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block POLISHED_CALCITE_WALL = registerBlock("polished_calcite_wall",
-            properties -> new WallBlock(properties
-                    .strength(1F, 1.0F).sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block CALCITE_BRICKS = registerBlock("calcite_bricks",
-            properties -> new Block(properties.strength(1F, 1.0F)
-                    .sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block CALCITE_BRICK_STAIRS = registerBlock("calcite_brick_stairs",
-            properties -> new StairBlock(Blocks.CALCITE.defaultBlockState(), properties
-                    .strength(1F, 1.0F).sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block CALCITE_BRICK_SLAB = registerBlock("calcite_brick_slab",
-            properties -> new SlabBlock(properties
-                    .strength(1F, 1.0F).sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block CALCITE_BRICK_WALL = registerBlock("calcite_brick_wall",
-            properties -> new WallBlock(properties
-                    .strength(1F, 1.0F).sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
     public static final Block CRACKED_CALCITE_BRICKS = registerBlock("cracked_calcite_bricks",
             properties -> new Block(properties.strength(1F, 1.0F)
                     .sound(BlockSoundSets.CALCITE)));
@@ -118,10 +74,6 @@ public class ModBlocks {
     public static final Block CHISELED_CALCITE_BRICKS = registerBlock("chiseled_calcite_bricks",
             properties -> new Block(properties.strength(1F, 1.0F)
                     .sound(BlockSoundSets.CALCITE)
-                    .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-    public static final Block CALCITE_BRICK_PILLAR = registerBlock("calcite_brick_pillar",
-            properties -> new RotatedPillarBlock(properties
-                    .strength(1F, 1.0F).sound(BlockSoundSets.CALCITE)
                     .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
 
 
@@ -1357,21 +1309,6 @@ public class ModBlocks {
     public static final Block CHISELED_PURPUR = registerBlock("chiseled_purpur",
             properties -> new Block(properties.strength(1.5F, 6.0F).sound(BlockSoundSets.STONE)
                     .mapColor(MapColor.COLOR_MAGENTA).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
-
-    //Snow Blocks
-    public static final Block SNOW_BRICKS = registerBlock("snow_bricks",
-            properties -> new Block(properties.strength(0.2F).sound(BlockSoundSets.SNOW)
-                    .mapColor(MapColor.SNOW).requiresCorrectToolForDrops()));
-    public static final Block SNOW_BRICK_STAIRS = registerBlock("snow_brick_stairs",
-            properties -> new StairBlock(Blocks.SNOW_BLOCK.defaultBlockState(), properties
-                    .strength(0.2F).sound(BlockSoundSets.SNOW)
-                    .mapColor(MapColor.SNOW).requiresCorrectToolForDrops()));
-    public static final Block SNOW_BRICK_SLAB = registerBlock("snow_brick_slab",
-            properties -> new SlabBlock(properties.strength(0.2F).sound(BlockSoundSets.SNOW)
-                    .mapColor(MapColor.SNOW).requiresCorrectToolForDrops()));
-    public static final Block SNOW_BRICK_WALL = registerBlock("snow_brick_wall",
-            properties -> new WallBlock(properties.strength(0.2F).sound(BlockSoundSets.SNOW)
-                    .mapColor(MapColor.SNOW).requiresCorrectToolForDrops()));
 
     //Tinted Glass Pane
     public static final Block TINTED_GLASS_PANE = registerBlock("tinted_glass_pane",

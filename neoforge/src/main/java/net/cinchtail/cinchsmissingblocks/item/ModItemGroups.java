@@ -18,20 +18,9 @@ public class ModItemGroups {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
-    public static final CreativeModeTab CINCHS_MISSING_BLOCKS = CreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.CALCITE_BRICKS))
+    public static final CreativeModeTab CINCHS_MISSING_BLOCKS = CreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.STONE_TILES))
             .title(Component.translatable("itemgroup.cinchsmissingblocks"))
             .displayItems((parameters, output) -> {
-                output.accept(ModBlocks.CALCITE_STAIRS);
-                output.accept(ModBlocks.CALCITE_SLAB);
-                output.accept(ModBlocks.CALCITE_WALL);
-                output.accept(ModBlocks.POLISHED_CALCITE);
-                output.accept(ModBlocks.POLISHED_CALCITE_STAIRS);
-                output.accept(ModBlocks.POLISHED_CALCITE_SLAB);
-                output.accept(ModBlocks.POLISHED_CALCITE_WALL);
-                output.accept(ModBlocks.CALCITE_BRICKS);
-                output.accept(ModBlocks.CALCITE_BRICK_STAIRS);
-                output.accept(ModBlocks.CALCITE_BRICK_SLAB);
-                output.accept(ModBlocks.CALCITE_BRICK_WALL);
                 output.accept(ModBlocks.CRACKED_CALCITE_BRICKS);
                 output.accept(ModBlocks.CRACKED_CALCITE_BRICK_STAIRS);
                 output.accept(ModBlocks.CRACKED_CALCITE_BRICK_SLAB);
@@ -41,7 +30,6 @@ public class ModItemGroups {
                 output.accept(ModBlocks.MOSSY_CALCITE_BRICK_SLAB);
                 output.accept(ModBlocks.MOSSY_CALCITE_BRICK_WALL);
                 output.accept(ModBlocks.CHISELED_CALCITE_BRICKS);
-                output.accept(ModBlocks.CALCITE_BRICK_PILLAR);
                 output.accept(ModBlocks.DRIPSTONE_STAIRS);
                 output.accept(ModBlocks.DRIPSTONE_SLAB);
                 output.accept(ModBlocks.DRIPSTONE_WALL);
@@ -352,10 +340,6 @@ public class ModItemGroups {
                 output.accept(ModBlocks.MOSSY_PRISMARINE_BRICK_WALL);
                 output.accept(ModBlocks.CHISELED_PRISMARINE_BRICKS);
                 output.accept(ModBlocks.PRISMARINE_BRICK_PILLAR);
-                output.accept(ModBlocks.SNOW_BRICKS);
-                output.accept(ModBlocks.SNOW_BRICK_STAIRS);
-                output.accept(ModBlocks.SNOW_BRICK_SLAB);
-                output.accept(ModBlocks.SNOW_BRICK_WALL);
                 output.accept(ModBlocks.SMOOTH_BASALT_STAIRS);
                 output.accept(ModBlocks.SMOOTH_BASALT_SLAB);
                 output.accept(ModBlocks.SMOOTH_BASALT_WALL);

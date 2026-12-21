@@ -31,7 +31,11 @@ public final class ModBuiltinPacks {
                     ModConfigs.doubleSlabsPackDefaultEnabled && !ModConfigs.configMissing
                             ? PackSource.DEFAULT
                             : PackSource.BUILT_IN,
-                    ModConfigs.doubleSlabsPackDefaultEnabled);
+                    false);
+
+            addPack(event, modId, "cinchs_classic_calcite", PackType.CLIENT_RESOURCES,
+                    "Cinch's Classic Calcite",
+                    PackSource.DEFAULT, false);
         }
 
         if (event.getPackType() == PackType.SERVER_DATA) {
