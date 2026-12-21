@@ -17,6 +17,7 @@ public class BuiltinResourcePacks {
 
     public static final String TUFF_PILLARS = "tuff_pillar_textures";
     public static final String DOUBLE_SLABS = "cinchs_double_slabs";
+    public static final String CLASSIC_CALCITE = "cinchs_classic_calcite";
 
     public static void registerBuiltinPacks(String modId) {
 
@@ -40,6 +41,13 @@ public class BuiltinResourcePacks {
                     ModConfigs.doubleSlabsPackDefaultEnabled && !ModConfigs.configMissing
                             ? ResourcePackActivationType.DEFAULT_ENABLED
                             : ResourcePackActivationType.NORMAL
+            );
+
+            ResourceManagerHelper.registerBuiltinResourcePack(
+                    Identifier.fromNamespaceAndPath(modId, CLASSIC_CALCITE),
+                    container,
+                    Component.literal("Cinch's Classic Calcite"),
+                    ResourcePackActivationType.NORMAL
             );
         });
     }

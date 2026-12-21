@@ -1,12 +1,10 @@
 {
   "replace": false,
   "values": [
-    "cinchsmissingblocks:calcite_stairs",
     "cinchsmissingblocks:dripstone_stairs",
     "cinchsmissingblocks:quartz_brick_stairs",
     "cinchsmissingblocks:end_stone_stairs",
     "cinchsmissingblocks:mossy_mud_brick_stairs",
-    "cinchsmissingblocks:polished_calcite_stairs",
     "cinchsmissingblocks:polished_dripstone_stairs",
     "cinchsmissingblocks:cracked_stone_brick_stairs",
     "cinchsmissingblocks:cracked_deepslate_brick_stairs",
@@ -27,7 +25,6 @@
     "cinchsmissingblocks:cut_red_sandstone_stairs",
     "cinchsmissingblocks:cracked_tuff_brick_stairs",
     "cinchsmissingblocks:mossy_tuff_brick_stairs",
-    "cinchsmissingblocks:calcite_brick_stairs",
     "cinchsmissingblocks:cracked_calcite_brick_stairs",
     "cinchsmissingblocks:mossy_calcite_brick_stairs",
     "cinchsmissingblocks:dripstone_brick_stairs",
@@ -45,7 +42,6 @@
     "cinchsmissingblocks:netherrack_stairs",
     "cinchsmissingblocks:packed_mud_stairs",
     "cinchsmissingblocks:mossy_prismarine_brick_stairs",
-    "cinchsmissingblocks:snow_brick_stairs",
     "cinchsmissingblocks:polished_end_stone_stairs",
     "cinchsmissingblocks:mossy_cobbled_deepslate_stairs",
     "cinchsmissingblocks:mossy_deepslate_brick_stairs",

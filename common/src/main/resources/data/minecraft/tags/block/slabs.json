@@ -1,12 +1,10 @@
 {
   "replace": false,
   "values": [
-    "cinchsmissingblocks:calcite_slab",
     "cinchsmissingblocks:dripstone_slab",
     "cinchsmissingblocks:quartz_brick_slab",
     "cinchsmissingblocks:end_stone_slab",
     "cinchsmissingblocks:mossy_mud_brick_slab",
-    "cinchsmissingblocks:polished_calcite_slab",
     "cinchsmissingblocks:polished_dripstone_slab",
     "cinchsmissingblocks:cracked_stone_brick_slab",
     "cinchsmissingblocks:cracked_deepslate_brick_slab",
@@ -24,7 +22,6 @@
     "cinchsmissingblocks:mossy_quartz_brick_slab",
     "cinchsmissingblocks:cracked_tuff_brick_slab",
     "cinchsmissingblocks:mossy_tuff_brick_slab",
-    "cinchsmissingblocks:calcite_brick_slab",
     "cinchsmissingblocks:cracked_calcite_brick_slab",
     "cinchsmissingblocks:mossy_calcite_brick_slab",
     "cinchsmissingblocks:dripstone_brick_slab",
@@ -42,7 +39,6 @@
     "cinchsmissingblocks:netherrack_slab",
     "cinchsmissingblocks:packed_mud_slab",
     "cinchsmissingblocks:mossy_prismarine_brick_slab",
-    "cinchsmissingblocks:snow_brick_slab",
     "cinchsmissingblocks:polished_end_stone_slab",
     "cinchsmissingblocks:mossy_cobbled_deepslate_slab",
     "cinchsmissingblocks:mossy_deepslate_brick_slab",

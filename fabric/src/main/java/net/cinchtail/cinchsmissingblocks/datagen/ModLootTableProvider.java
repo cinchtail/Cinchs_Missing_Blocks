@@ -26,17 +26,6 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
     @Override
     public void generate() {
 
-        dropSelf(ModBlocks.CALCITE_STAIRS);
-        add(ModBlocks.CALCITE_SLAB, createSlabItemTable(ModBlocks.CALCITE_SLAB));
-        dropSelf(ModBlocks.CALCITE_WALL);
-        dropSelf(ModBlocks.POLISHED_CALCITE);
-        dropSelf(ModBlocks.POLISHED_CALCITE_STAIRS);
-        add(ModBlocks.POLISHED_CALCITE_SLAB, createSlabItemTable(ModBlocks.POLISHED_CALCITE_SLAB));
-        dropSelf(ModBlocks.POLISHED_CALCITE_WALL);
-        dropSelf(ModBlocks.CALCITE_BRICKS);
-        dropSelf(ModBlocks.CALCITE_BRICK_STAIRS);
-        add(ModBlocks.CALCITE_BRICK_SLAB, createSlabItemTable(ModBlocks.CALCITE_BRICK_SLAB));
-        dropSelf(ModBlocks.CALCITE_BRICK_WALL);
         dropSelf(ModBlocks.CRACKED_CALCITE_BRICKS);
         dropSelf(ModBlocks.CRACKED_CALCITE_BRICK_STAIRS);
         add(ModBlocks.CRACKED_CALCITE_BRICK_SLAB, createSlabItemTable(ModBlocks.CRACKED_CALCITE_BRICK_SLAB));
@@ -46,7 +35,6 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         add(ModBlocks.MOSSY_CALCITE_BRICK_SLAB, createSlabItemTable(ModBlocks.MOSSY_CALCITE_BRICK_SLAB));
         dropSelf(ModBlocks.MOSSY_CALCITE_BRICK_WALL);
         dropSelf(ModBlocks.CHISELED_CALCITE_BRICKS);
-        dropSelf(ModBlocks.CALCITE_BRICK_PILLAR);
 
         dropSelf(ModBlocks.DRIPSTONE_STAIRS);
         add(ModBlocks.DRIPSTONE_SLAB, createSlabItemTable(ModBlocks.DRIPSTONE_SLAB));
@@ -331,56 +319,6 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.NETHERRACK_STAIRS);
         add(ModBlocks.NETHERRACK_SLAB, createSlabItemTable(ModBlocks.NETHERRACK_SLAB));
         dropSelf(ModBlocks.NETHERRACK_WALL);
-
-        this.add(ModBlocks.SNOW_BRICKS, block ->
-                createSilkTouchDispatchTable(block, LootItem.lootTableItem(Items.SNOWBALL)
-                        .apply(SetItemCountFunction.setCount(ContextIntProviders.exactly(4)))
-                        .apply(ApplyExplosionDecay.explosionDecay())
-                )
-        );
-        this.add(ModBlocks.SNOW_BRICK_STAIRS, block ->
-                createSilkTouchDispatchTable(block, LootItem.lootTableItem(Items.SNOWBALL)
-                        .apply(SetItemCountFunction.setCount(ContextIntProviders.exactly(4)))
-                        .apply(ApplyExplosionDecay.explosionDecay())
-                )
-        );
-        this.add(ModBlocks.SNOW_BRICK_SLAB, block ->
-                LootTable.lootTable().withPool(LootPool.lootPool()
-                        .setRolls(ContextIntProviders.exactly(1))
-
-                        .add(LootItem.lootTableItem(block)
-                                .when(this.hasSilkTouch())
-                                .when(MatchBlock.blockMatches(this.blocks, block,
-                                        StatePropertiesPredicate.Builder.properties()
-                                                .hasProperty(SlabBlock.TYPE, SlabType.DOUBLE)))
-                                .apply(SetItemCountFunction.setCount(ContextIntProviders.exactly(2)))
-
-                                .otherwise(LootItem.lootTableItem(block).when(this.hasSilkTouch())
-                                )
-
-                                .otherwise(LootItem.lootTableItem(Items.SNOWBALL)
-                                        .when(this.doesNotHaveSilkTouch())
-                                        .when(MatchBlock.blockMatches(this.blocks, block,
-                                                StatePropertiesPredicate.Builder.properties()
-                                                        .hasProperty(SlabBlock.TYPE, SlabType.DOUBLE)))
-                                        .apply(SetItemCountFunction.setCount(ContextIntProviders.exactly(4)))
-                                        .apply(ApplyExplosionDecay.explosionDecay())
-                                )
-
-                                .otherwise(LootItem.lootTableItem(Items.SNOWBALL)
-                                        .when(this.doesNotHaveSilkTouch())
-                                        .apply(SetItemCountFunction.setCount(ContextIntProviders.exactly(2)))
-                                        .apply(ApplyExplosionDecay.explosionDecay())
-                                )
-                        )
-                )
-        );
-        this.add(ModBlocks.SNOW_BRICK_WALL, block ->
-                createSilkTouchDispatchTable(block, LootItem.lootTableItem(Items.SNOWBALL)
-                        .apply(SetItemCountFunction.setCount(ContextIntProviders.exactly(4)))
-                        .apply(ApplyExplosionDecay.explosionDecay())
-                )
-        );
 
         dropSelf(ModBlocks.NETHER_BRICK_FENCE_GATE);
         dropSelf(ModBlocks.CRACKED_NETHER_BRICK_STAIRS);

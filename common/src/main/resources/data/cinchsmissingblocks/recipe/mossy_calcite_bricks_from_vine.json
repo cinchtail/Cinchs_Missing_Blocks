@@ -3,7 +3,7 @@
   "category": "building",
   "group": "mossy_calcite_bricks",
   "ingredients": [
-    "cinchsmissingblocks:calcite_bricks",
+    "minecraft:polished_calcite_bricks",
     "minecraft:vine"
   ],
   "result": {

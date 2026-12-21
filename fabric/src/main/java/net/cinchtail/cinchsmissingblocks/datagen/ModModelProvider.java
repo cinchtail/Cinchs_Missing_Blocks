@@ -19,22 +19,8 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators gen) {
-        var polishedCalciteFamily = gen.family(ModBlocks.POLISHED_CALCITE);
-        var calciteBricksFamily = gen.family(ModBlocks.CALCITE_BRICKS);
         var crackedCalciteBricksFamily = gen.family(ModBlocks.CRACKED_CALCITE_BRICKS);
         var mossyCalciteBricksFamily = gen.family(ModBlocks.MOSSY_CALCITE_BRICKS);
-
-        BlockModelHelpers.stairs(gen, ModBlocks.CALCITE_STAIRS, Blocks.CALCITE);
-        BlockModelHelpers.slab(gen, ModBlocks.CALCITE_SLAB, Blocks.CALCITE, Blocks.CALCITE);
-        BlockModelHelpers.wall(gen, ModBlocks.CALCITE_WALL, Blocks.CALCITE);
-
-        polishedCalciteFamily.stairs(ModBlocks.POLISHED_CALCITE_STAIRS);
-        polishedCalciteFamily.slab(ModBlocks.POLISHED_CALCITE_SLAB);
-        polishedCalciteFamily.wall(ModBlocks.POLISHED_CALCITE_WALL);
-
-        calciteBricksFamily.stairs(ModBlocks.CALCITE_BRICK_STAIRS);
-        calciteBricksFamily.slab(ModBlocks.CALCITE_BRICK_SLAB);
-        calciteBricksFamily.wall(ModBlocks.CALCITE_BRICK_WALL);
 
         crackedCalciteBricksFamily.stairs(ModBlocks.CRACKED_CALCITE_BRICK_STAIRS);
         crackedCalciteBricksFamily.slab(ModBlocks.CRACKED_CALCITE_BRICK_SLAB);
@@ -45,9 +31,6 @@ public class ModModelProvider extends FabricModelProvider {
         mossyCalciteBricksFamily.wall(ModBlocks.MOSSY_CALCITE_BRICK_WALL);
 
         BlockModelHelpers.cubeColumn(gen, ModBlocks.CHISELED_CALCITE_BRICKS, ModBlocks.CHISELED_CALCITE_BRICKS);
-
-        BlockModelHelpers.pillar(gen, ModBlocks.CALCITE_BRICK_PILLAR, ModBlocks.CALCITE_BRICK_PILLAR);
-
 
         var polishedDripstoneFamily = gen.family(ModBlocks.POLISHED_DRIPSTONE);
         var dripstoneBricksFamily = gen.family(ModBlocks.DRIPSTONE_BRICKS);
@@ -386,12 +369,6 @@ public class ModModelProvider extends FabricModelProvider {
         gen.createTrivialCube(ModBlocks.CHISELED_PRISMARINE_BRICKS);
 
         BlockModelHelpers.pillar(gen, ModBlocks.PRISMARINE_BRICK_PILLAR, ModBlocks.PRISMARINE_BRICK_PILLAR);
-
-        var snowBricksFamily = gen.family(ModBlocks.SNOW_BRICKS);
-
-        snowBricksFamily.stairs(ModBlocks.SNOW_BRICK_STAIRS);
-        snowBricksFamily.slab(ModBlocks.SNOW_BRICK_SLAB);
-        snowBricksFamily.wall(ModBlocks.SNOW_BRICK_WALL);
 
         BlockModelHelpers.stairs(gen, ModBlocks.SMOOTH_BASALT_STAIRS, Blocks.SMOOTH_BASALT);
         BlockModelHelpers.slab(gen, ModBlocks.SMOOTH_BASALT_SLAB, Blocks.SMOOTH_BASALT, Blocks.SMOOTH_BASALT);

@@ -4,7 +4,7 @@
   "group": "mossy_calcite_bricks",
   "key": {
     "#": "minecraft:moss_carpet",
-    "B": "cinchsmissingblocks:calcite_bricks"
+    "B": "minecraft:polished_calcite_bricks"
   },
   "pattern": [
     "#",

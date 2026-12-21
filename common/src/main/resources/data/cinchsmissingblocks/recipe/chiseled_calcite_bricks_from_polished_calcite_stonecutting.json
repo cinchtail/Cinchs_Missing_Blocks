@@ -1,6 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": "cinchsmissingblocks:polished_calcite",
+  "ingredient": "minecraft:polished_calcite",
   "result": {
     "id": "cinchsmissingblocks:chiseled_calcite_bricks"
   }
