@@ -833,7 +833,7 @@ public class ModBlocks {
     public static final Block POLISHED_DEEPSLATE_BUTTON = registerBlock("polished_deepslate_button",
             properties -> new ButtonBlock(ModBlockSetType.POLISHED_DEEPSLATE, 20, properties
                     .noCollision().strength(0.5F).pushReaction(PushReaction.POPPED).forceSolidOn()
-                    .mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()));
+                    .mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM)));
 
     //Blackstone Bricks
     public static final Block CRACKED_POLISHED_BLACKSTONE_BRICK_STAIRS = registerBlock("cracked_polished_blackstone_brick_stairs",
