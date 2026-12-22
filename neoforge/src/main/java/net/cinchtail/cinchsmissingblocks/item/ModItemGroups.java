@@ -19,7 +19,7 @@ public class ModItemGroups {
     private static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     public static final CreativeModeTab CINCHS_MISSING_BLOCKS = CreativeModeTab.builder().title(Component.translatable("itemgroup.cinchsmissingblocks"))
-            .icon(() -> new ItemStack(ModBlocks.CALCITE_BRICKS)).displayItems((displayContext, entries) -> {
+            .icon(() -> new ItemStack(ModBlocks.STONE_TILES)).displayItems((displayContext, entries) -> {
                 entries.accept(ModBlocks.CALCITE_STAIRS);
                 entries.accept(ModBlocks.CALCITE_SLAB);
                 entries.accept(ModBlocks.CALCITE_WALL);
