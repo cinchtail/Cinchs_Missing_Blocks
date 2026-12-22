@@ -465,7 +465,7 @@ public class ModItemGroups {
             }
 
         });
-        builder.icon(() -> new ItemStack(ModBlocks.CALCITE_BRICKS.get()));
+        builder.icon(() -> new ItemStack(ModBlocks.STONE_TILES.get()));
         builder.title(Component.translatable(CINCHSMISSINGBLOCKS_TAB_TITLE));
         return builder.build();
     });

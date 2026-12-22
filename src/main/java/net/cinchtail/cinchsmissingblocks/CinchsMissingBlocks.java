@@ -7,6 +7,8 @@ import net.cinchtail.cinchsmissingblocks.item.ModItems;
 import net.cinchtail.cinchsmissingblocks.network.ClientConfigSender;
 import net.cinchtail.cinchsmissingblocks.network.NetworkInit;
 import net.cinchtail.cinchsmissingblocks.pack.ModBuiltinPacks;
+import net.minecraft.client.renderer.ItemBlockRenderTypes;
+import net.minecraft.client.renderer.chunk.ChunkSectionLayer;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
@@ -35,7 +37,7 @@ public class CinchsMissingBlocks {
 
     @SubscribeEvent
     public void onClientSetup(FMLClientSetupEvent event) {
-        //ItemBlockRenderTypes.setRenderLayer(ModBlocks.TINTED_GLASS_PANE.get(), RenderType.translucent());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.TINTED_GLASS_PANE.get(), ChunkSectionLayer.TRANSLUCENT);
     }
 
     @SubscribeEvent

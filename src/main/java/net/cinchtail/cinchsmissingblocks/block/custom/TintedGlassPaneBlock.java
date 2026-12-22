@@ -1,21 +1,24 @@
 package net.cinchtail.cinchsmissingblocks.block.custom;
 
-import net.minecraft.core.BlockPos;
-import net.minecraft.world.level.BlockGetter;
+import com.mojang.serialization.MapCodec;
 import net.minecraft.world.level.block.IronBarsBlock;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class TintedGlassPaneBlock extends IronBarsBlock {
 
-    public TintedGlassPaneBlock(Properties properties) {
+    public static final MapCodec<TintedGlassPaneBlock> CODEC = simpleCodec(TintedGlassPaneBlock::new);
+
+    public MapCodec<TintedGlassPaneBlock> codec() {
+        return CODEC;
+    }
+    public TintedGlassPaneBlock(BlockBehaviour.Properties properties) {
         super(properties);
     }
-
-    protected boolean propagatesSkylightDown(BlockState blockState, BlockGetter reader, BlockPos blockPos) {
+    protected boolean propagatesSkylightDown(BlockState blockState) {
         return false;
     }
-
-    protected int getLightBlock(BlockState blockState, BlockGetter level, BlockPos blockPos) {
+    protected int getLightBlock(BlockState blockState) {
         return 7;
     }
 }
