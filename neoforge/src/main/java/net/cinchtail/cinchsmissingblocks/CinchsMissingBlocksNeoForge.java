@@ -3,6 +3,7 @@ package net.cinchtail.cinchsmissingblocks;
 import net.cinchtail.cinchsmissingblocks.block.ModBlocks;
 import net.cinchtail.cinchsmissingblocks.item.ModItemGroups;
 import net.cinchtail.cinchsmissingblocks.item.ModItems;
+import net.cinchtail.cinchsmissingblocks.network.NetworkInit;
 import net.cinchtail.cinchsmissingblocks.pack.ModBuiltinPacks;
 import net.minecraft.core.registries.Registries;
 import net.neoforged.bus.api.IEventBus;
@@ -20,6 +21,7 @@ public class CinchsMissingBlocksNeoForge {
 
     public CinchsMissingBlocksNeoForge(IEventBus modEventBus) {
         CinchsMissingBlocks.initialize(FMLPaths.CONFIGDIR.get());
+        modEventBus.register(NetworkInit.class);
         modEventBus.addListener(this::onRegister);
         modEventBus.addListener(this::addPackFinders);
         LOGGER.info("Cinch's Missing Blocks initialized on NeoForge 26.2");

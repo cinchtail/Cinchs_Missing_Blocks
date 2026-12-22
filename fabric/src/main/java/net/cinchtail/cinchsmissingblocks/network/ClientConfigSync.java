@@ -29,11 +29,12 @@ public class ClientConfigSync {
                             }
 
                             Component message = Component.literal(
-                                    "Your Cinch's Missing Blocks config does not match the server.\n\n" +
-                                            "Server requires: " + serverValue + "\n" +
-                                            "Your config: " + clientValue + "\n\n" +
-                                            "Update your config and reconnect.\n" +
-                                            ".minecraft/config/cinchsmissingblocks.json"
+                                    "Config Mismatch\n\n" +
+                                            "Your Cinch's Missing Blocks config does not match the server.\n\n" +
+                                            "Server requires: \"enableTuffBrickPillar\": " + serverValue + "\n" +
+                                            "Your config: \"enableTuffBrickPillar\": " + clientValue + "\n\n" +
+                                            "Please update your config and reconnect.\n\n" +
+                                            "Your config is located in .minecraft/config/cinchsmissingblocks.json."
                             );
 
                             mc.disconnect(new TitleScreen(), false);
