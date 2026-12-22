@@ -21,7 +21,7 @@ public class ModItemGroups {
 
     public static final CreativeModeTab CINCHS_MISSING_BLOCKS = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
             Identifier.fromNamespaceAndPath(MOD_ID, "cinchs_missing_blocks"),
-            FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.CALCITE_BRICKS))
+            FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.STONE_TILES))
                     .title(Component.translatable("itemgroup.cinchsmissingblocks"))
                     .displayItems((parameters, output) -> {
                         output.accept(ModBlocks.CALCITE_STAIRS);

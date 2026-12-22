@@ -6,7 +6,7 @@ Cinch's Missing Blocks aims to add all the block variants that Mojang skipped. F
 
 ### 439 Total Blocks
 
-**Calcite Blocks:** Polished, bricks, cracked bricks, and mossy bricks variants as well as chiseled calcite bricks and calcite brick pillars. Normal calcite now has slabs, stairs, and walls too.
+**Calcite Blocks:** Polished, bricks, cracked bricks, and mossy bricks variants as well as chiseled calcite bricks and calcite brick pillars. Normal calcite now has slabs, stairs, and walls too. (In 26.3 or higher, all the calcite blocks that got added in vanilla are removed from the mod. A texture pack that enables the classic mod textures is included)
 
 **Dripstone Blocks:** Polished, bricks, cracked bricks, and mossy bricks variants as well as chiseled dripstone bricks and dripstone brick pillars. Normal dripstone now has slabs, stairs, and walls too.
 
@@ -56,7 +56,7 @@ Cinch's Missing Blocks aims to add all the block variants that Mojang skipped. F
 
 **Prismarine Blocks:** Cracked prismarine bricks, mossy prismarine bricks, chiseled prismarine bricks, prismarine brick pillars, and the missing prismarine brick wall and dark prismarine wall.
 
-**Snow Blocks:** Snow bricks (Not present in 26.3+ since mojang added these blocks).
+**Snow Blocks:** Snow bricks (Not present in 26.4 or higher since mojang added these blocks).
 
 **Basalt Blocks:** Smooth basalt now has slabs, stairs, and walls.
 
@@ -64,7 +64,7 @@ Cinch's Missing Blocks aims to add all the block variants that Mojang skipped. F
 
 **Glass Blocks:** Tinted glass pane that blocks partial light.
 
-**Concrete Blocks:** Slabs, stairs, and walls for concrete (Slabs and stairs not present in 26.2+ since mojang added these blocks).
+**Concrete Blocks:** Slabs, stairs, and walls for concrete (Slabs and stairs not present in 26.3 or higher since mojang added these blocks).
 
 **Terracotta Blocks:** Slabs, stairs, and walls for terracotta as well as a glazed version of regular terracotta.
 
@@ -80,7 +80,7 @@ Cinch's Missing Blocks aims to add all the block variants that Mojang skipped. F
 
 ### NOTES:
 - All polished, brick, cracked brick, mossy brick, and tile variants added come with slabs stairs and walls.
-- All solid blocks are also sulfur cube compatible in 26.2+ and are part of the right sulfur cube archetypes.
+- All solid blocks are also sulfur cube compatible in 26.2 or higher and are part of the right sulfur cube archetypes.
 - A few vanilla recipes are changed either to fit in new blocks or fix inconsistencies.
 
 ## Configs
@@ -89,7 +89,7 @@ All configs accept two possible values: (True/False)
 
 **enableTerracottaVariants:** Can be used to enable/disable all terracotta stairs, slabs, and walls.
 
-**enableConcreteVariants:** Can be used to enable/disable all concrete stairs, slabs, and walls. Only the walls are added in 26.3 and higher since Mojang added the stairs and slabs.
+**enableConcreteVariants:** (enableConcreteWalls in 26.3 or higher due to the slabs and stairs getting added to vanilla) Can be used to enable/disable all concrete stairs, slabs, and walls. Only the walls are added in 26.3 and higher since Mojang added the stairs and slabs.
 
 **enableTuffBrickPillar:** When set to true, Chiseled Tuff Bricks is renamed to Tuff Brick Pillar and is remade into a pillar block. Chiseled Tuff is renamed to Chiseled Tuff Bricks and the recipes for both blocks are changed.
 
