@@ -21,7 +21,7 @@ public class ModItemGroups {
     public static final ItemGroup CINCHS_MISSING_BLOCKS = Registry.register(net.minecraft.registry.Registries.ITEM_GROUP,
             Identifier.of(MOD_ID, "cinchs_missing_blocks"),
             FabricItemGroup.builder().displayName(Text.translatable("itemgroup.cinchsmissingblocks"))
-                    .icon(() -> new ItemStack(ModBlocks.CALCITE_BRICKS)).entries((displayContext, entries) -> {
+                    .icon(() -> new ItemStack(ModBlocks.STONE_TILES)).entries((displayContext, entries) -> {
                         entries.add(ModBlocks.CALCITE_STAIRS);
                         entries.add(ModBlocks.CALCITE_SLAB);
                         entries.add(ModBlocks.CALCITE_WALL);
